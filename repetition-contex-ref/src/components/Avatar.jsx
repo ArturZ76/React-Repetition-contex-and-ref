@@ -1,7 +1,7 @@
 import { useContext, use } from "react";
 import { UserContext } from "../context/UserContext";
 
-export const Avatar = ({isLoading = true}) => {
+export const Avatar = () => {
 
   // if(isLoading){
   //   return <div>Loading user data...</div>
